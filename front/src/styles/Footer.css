@@ -4,4 +4,18 @@
     color: #fff;
     padding: 10px 0;
     font-size: 1.2rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 3rem;
+}
+
+.footer-link {
+    color: #fff;
+    text-decoration: none;
+    margin-right: 10px;
+    font-size: 1.2rem;
+    &:hover {
+        text-decoration: underline;
+    }
 }

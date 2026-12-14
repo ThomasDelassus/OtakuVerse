@@ -17,6 +17,8 @@ import Login from './pages/Login'
 import Register from './pages/Register'
 import Profils from './pages/Profils'
 import EditProfil from './pages/Edit/EditProfil'
+import MentionsLegales from './pages/MentionsLegales'
+import PolitiqueConfidentialite from './pages/PolitiqueConfidentialite'
 
 import Header from './layouts/Header'
 import Footer from './layouts/Footer'
@@ -70,7 +72,10 @@ function App() {
         <Route element={<PublicOnlyRoute />}>
           <Route path='/login' element={<Login />} />
           <Route path='/register' element={<Register />} />
+          <Route path='/mentions-legales' element={<MentionsLegales />} />
+          <Route path='/politique-confidentialite' element={<PolitiqueConfidentialite />} />
         </Route>
+
       </Routes>
 
       <Footer />
